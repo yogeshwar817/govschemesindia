@@ -1,0 +1,351 @@
+[
+    {
+        "id": "pmjd",
+        "name": "Pradhan Mantri Jan Dhan Yojana",
+        "category": "Financial",
+        "eligibility": "All Citizens",
+        "description": "A focused financial inclusion scheme to provide access to financial services like banking, remittance, credit, insurance, and pension.",
+        "benefits": [
+            "No minimum balance required.",
+            "Interest on deposit.",
+            "Accidental insurance cover of Rs. 2 lakhs.",
+            "Life insurance cover of Rs. 30,000."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "PAN Card",
+            "Voter ID / Driving License"
+        ],
+        "link": "https://pmjdy.gov.in/"
+    },
+    {
+        "id": "pmjay",
+        "name": "Ayushman Bharat (PM-JAY)",
+        "category": "Health",
+        "eligibility": "Low Income Families",
+        "description": "The world's largest government-funded healthcare program targeting 50 crore beneficiaries.",
+        "benefits": [
+            "Cover of Rs. 5 lakhs per family per year.",
+            "Cashless treatment at empaneled hospitals.",
+            "Covers secondary and tertiary care hospitalization."
+        ],
+        "documents": [
+            "Age & Identity Proof",
+            "Income Certificate",
+            "Ration Card"
+        ],
+        "link": "https://pmjay.gov.in/"
+    },
+    {
+        "id": "pmjjby",
+        "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+        "category": "Financial",
+        "eligibility": "18-50 Years",
+        "description": "A renewable one-year life insurance scheme offering coverage for death due to any reason.",
+        "benefits": [
+            "Life cover of Rs. 2 lakhs.",
+            "Premium of Rs. 436 per annum.",
+            "Auto-debit facility from bank account."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Bank Account"
+        ],
+        "link": "https://www.jansuraksha.gov.in/"
+    },
+    {
+        "id": "apy",
+        "name": "Atal Pension Yojana",
+        "category": "Financial",
+        "eligibility": "18-40 Years",
+        "description": "A pension scheme for citizens of India focused on the unorganized sector workers.",
+        "benefits": [
+            "Guaranteed pension of Rs. 1000 to Rs. 5000 per month.",
+            "Government co-contribution for eligible subscribers.",
+            "Pension to spouse after subscriber's death."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Mobile Number",
+            "Savings Bank Account"
+        ],
+        "link": "https://www.npscra.nsdl.co.in/scheme-details.php"
+    },
+    {
+        "id": "pmsby",
+        "name": "Pradhan Mantri Suraksha Bima Yojana",
+        "category": "Financial",
+        "eligibility": "18-70 Years",
+        "description": "An accident insurance scheme offering accidental death and disability cover.",
+        "benefits": [
+            "Accidental death cover of Rs. 2 lakhs.",
+            "Premium of Rs. 20 per annum.",
+            "Partial disability cover of Rs. 1 lakh."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Bank Account"
+        ],
+        "link": "https://www.jansuraksha.gov.in/"
+    },
+    {
+        "id": "pmay",
+        "name": "Pradhan Mantri Awas Yojana",
+        "category": "Housing",
+        "eligibility": "Low Income Group",
+        "description": "A mission to provide affordable housing to the urban poor with a target of building 20 million affordable houses.",
+        "benefits": [
+            "Interest subsidy on home loans.",
+            "Central assistance for house construction.",
+            "Preference to female members in ownership."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Income Certificate",
+            "Property Documents"
+        ],
+        "link": "https://pmaymis.gov.in/"
+    },
+    {
+        "id": "ujjwala",
+        "name": "Pradhan Mantri Ujjwala Yojana",
+        "category": "Women & Child",
+        "eligibility": "Women (BPL Households)",
+        "description": "Scheme for providing free LPG connections to women from Below Poverty Line (BPL) households.",
+        "benefits": [
+            "Financial support of Rs 1600 for each LPG connection.",
+            "Interest-free loan for stove and refill.",
+            "Smoke-free healthy cooking environment."
+        ],
+        "documents": [
+            "BPL Ration Card",
+            "Aadhaar Card",
+            "Bank Account"
+        ],
+        "link": "https://www.pmuy.gov.in/"
+    },
+    {
+        "id": "mudra",
+        "name": "Pradhan Mantri Mudra Yojana",
+        "category": "Business",
+        "eligibility": "Entrepreneurs, Small Business",
+        "description": "Provides loans up to 10 lakhs to the non-corporate, non-farm small/micro enterprises.",
+        "benefits": [
+            "Shishu: Loans up to Rs. 50,000.",
+            "Kishore: Loans Rs. 50,000 to Rs. 5 Lakhs.",
+            "Tarun: Loans Rs. 5 Lakhs to Rs. 10 Lakhs."
+        ],
+        "documents": [
+            "Identity Proof",
+            "Business Proof",
+            "Bank Statement"
+        ],
+        "link": "https://www.mudra.org.in/"
+    },
+    {
+        "id": "standup",
+        "name": "Stand Up India",
+        "category": "Business",
+        "eligibility": "SC/ST, Women Entrepreneurs",
+        "description": "Facilitates bank loans between 10 lakh and 1 Crore to at least one SC or ST borrower and at least one woman borrower per bank branch.",
+        "benefits": [
+            "Loans from Rs. 10 Lakh to Rs. 1 Crore.",
+            "Support for greenfield enterprises.",
+            "Refinance window through SIDBI."
+        ],
+        "documents": [
+            "Identity Proof",
+            "Caste Certificate (if applicable)",
+            "Project Report"
+        ],
+        "link": "https://www.standupmitra.in/"
+    },
+    {
+        "id": "svanidhi",
+        "name": "PM SVANidhi",
+        "category": "Business",
+        "eligibility": "Street Vendors",
+        "description": "Special Micro-Credit Facility for Street Vendors to restart their livelihoods.",
+        "benefits": [
+            "Working capital loan up to Rs. 10,000.",
+            "Incentives on digital transactions.",
+            "Interest subsidy of 7%."
+        ],
+        "documents": [
+            "Vending Certificate / ID Card",
+            "Aadhaar Card",
+            "Bank Account"
+        ],
+        "link": "https://pmsvanidhi.mohua.gov.in/"
+    },
+    {
+        "id": "smart-cities",
+        "name": "Smart Cities Mission",
+        "category": "Infrastructure",
+        "eligibility": "Cities",
+        "description": "An urban renewal and retrofitting program by the Government of India with the mission to develop 100 smart cities.",
+        "benefits": [
+            "Improved infrastructure.",
+            "Sustainable environment.",
+            "Smart solutions for urban problems."
+        ],
+        "documents": [
+            "N/A (City Level)"
+        ],
+        "link": "https://smartcities.gov.in/"
+    },
+    {
+        "id": "amrut",
+        "name": "AMRUT",
+        "category": "Infrastructure",
+        "eligibility": "Cities",
+        "description": "Atal Mission for Rejuvenation and Urban Transformation to provide basic services (e.g. water supply, sewerage) to households.",
+        "benefits": [
+            "Use of technology and digital solutions.",
+            "Improvement in quality of life.",
+            "Better public transport."
+        ],
+        "documents": [
+            "N/A (Municipality Level)"
+        ],
+        "link": "https://amrut.gov.in/"
+    },
+    {
+        "id": "pmkisan",
+        "name": "Pradhan Mantri Kisan Samman Nidhi",
+        "category": "Agriculture",
+        "eligibility": "Farmers",
+        "description": "An initiative to provide income support to all Small and Marginal landholding farmer families.",
+        "benefits": [
+            "Rs. 6000 per year in 3 installments.",
+            "Direct Benefit Transfer (DBT).",
+            "Financial stability for farmers."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Landholding papers",
+            "Bank Account"
+        ],
+        "link": "https://pmkisan.gov.in/"
+    },
+    {
+        "id": "pmfby",
+        "name": "Pradhan Mantri Fasal Bima Yojana",
+        "category": "Agriculture",
+        "eligibility": "Farmers",
+        "description": "A crop insurance scheme to provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crops.",
+        "benefits": [
+            "Low premium rates.",
+            "Full sum insured without capping.",
+            "Use of technology for assessment."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Land Documents",
+            "Sowing Certificate"
+        ],
+        "link": "https://pmfby.gov.in/"
+    },
+    {
+        "id": "soil-health",
+        "name": "Soil Health Card Scheme",
+        "category": "Agriculture",
+        "eligibility": "Farmers",
+        "description": "A scheme to issue soil health cards to farmers which will carry crop-wise recommendations of nutrients and fertilizers.",
+        "benefits": [
+            "Information on soil nutrient status.",
+            "Recommendations on dosage of fertilizers.",
+            "Improved soil health and fertility."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Soil Sample"
+        ],
+        "link": "https://soilhealth.dac.gov.in/"
+    },
+    {
+        "id": "skill-india",
+        "name": "Skill India",
+        "category": "Education",
+        "eligibility": "Youth",
+        "description": "A campaign to train over 40 crore people in India in different skills by 2022.",
+        "benefits": [
+            "Vocational training.",
+            "Certification and job placement assistance.",
+            "Entrepreneurship support."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Educational Certificates"
+        ],
+        "link": "https://www.skillindia.gov.in/"
+    },
+    {
+        "id": "pmkvy",
+        "name": "Pradhan Mantri Kaushal Vikas Yojana",
+        "category": "Education",
+        "eligibility": "Youth",
+        "description": "The flagship scheme of the Ministry of Skill Development & Entrepreneurship (MSDE) to enable Indian youth to take up industry-relevant skill training.",
+        "benefits": [
+            "Short-term training.",
+            "Recognition of Prior Learning (RPL).",
+            "Placement assistance."
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Bank Account"
+        ],
+        "link": "https://www.pmkvyofficial.org/"
+    },
+    {
+        "id": "digital-india",
+        "name": "Digital India",
+        "category": "Education",
+        "eligibility": "All Citizens",
+        "description": "A flagship programme to transform India into a digitally empowered society and knowledge economy.",
+        "benefits": [
+            "Digital infrastructure as a utility.",
+            "Governance and services on demand.",
+            "Digital empowerment of citizens."
+        ],
+        "documents": [
+            "N/A"
+        ],
+        "link": "https://digitalindia.gov.in/"
+    },
+    {
+        "id": "bbbp",
+        "name": "Beti Bachao Beti Padhao",
+        "category": "Women & Child",
+        "eligibility": "Girl Child",
+        "description": "A campaign to generate awareness and improve the efficiency of welfare services intended for girls in India.",
+        "benefits": [
+            "Prevention of gender-biased sex selective elimination.",
+            "Ensuring survival and protection of the girl child.",
+            "Ensuring education and participation of the girl child."
+        ],
+        "documents": [
+            "Birth Certificate of Girl Child",
+            "Parents' ID"
+        ],
+        "link": "https://wcd.nic.in/bbbp-schemes"
+    },
+    {
+        "id": "ssy",
+        "name": "Sukanya Samriddhi Yojana",
+        "category": "Women & Child",
+        "eligibility": "Girl Child (<10 Years)",
+        "description": "A small deposit scheme for the girl child meant to meet the education and marriage expenses.",
+        "benefits": [
+            "High interest rate.",
+            "Tax benefits under 80C.",
+            "Account can be opened in Post Office or Bank."
+        ],
+        "documents": [
+            "Birth Certificate of Girl Child",
+            "Parents' ID",
+            "Address Proof"
+        ],
+        "link": "https://www.nsiindia.gov.in/"
+    }
+]

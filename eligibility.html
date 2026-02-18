@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Eligibility - GovSchemes India</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- premium background elements -->
+    <div class="tech-bg">
+        <div class="code-pattern"></div>
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-landmark"></i>
+                <span>GovSchemes<span class="highlight">India</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schemes.html">All Schemes</a></li>
+                <li><a href="eligibility.html" class="active">Check Eligibility</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="section" style="padding-bottom: 20px;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Check Your Eligibility</h2>
+                <div class="line"></div>
+                <p style="margin-top:15px; color: var(--text-muted);">Answer a few simple questions to find government
+                    schemes you may be eligible for.</p>
+            </div>
+
+            <!-- Eligibility Form -->
+            <div class="eligibility-container">
+                <form id="eligibilityForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Gender</label>
+                            <select id="userGender" required>
+                                <option value="">Select Gender</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Age (Years)</label>
+                            <input type="number" id="userAge" placeholder="e.g. 25" min="0" max="100" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Occupation / Category</label>
+                            <select id="userCategory" required>
+                                <option value="">Select Category</option>
+                                <option value="Student">Student / Youth</option>
+                                <option value="Farmer">Farmer</option>
+                                <option value="Business">Entrepreneur / Business</option>
+                                <option value="Street Vendor">Street Vendor</option>
+                                <option value="Unemployed">Unemployed</option>
+                                <option value="Senior Citizen">Retiree / Senior Citizen</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Annual Family Income</label>
+                            <select id="userIncome">
+                                <option value="High">Above 5 Lakhs</option>
+                                <option value="Medium">2.5 Lakhs - 5 Lakhs</option>
+                                <option value="Low">Below 2.5 Lakhs (Low Income/BPL)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="width: 100%; margin-top: 20px;">Find
+                        Schemes</button>
+                </form>
+            </div>
+
+            <!-- Search by Document Section -->
+            <div class="eligibility-container" style="margin-top: 30px; border-top-color: var(--secondary-color);">
+                <div class="section-header" style="margin-bottom: 20px;">
+                    <h3 style="font-size: 1.5rem; color: var(--primary-color);">Have Specific Documents?</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Select a document you process to find
+                        schemes that require it.</p>
+                </div>
+                <form id="documentForm">
+                    <div class="form-group" style="margin-bottom: 20px;">
+                        <label>Select Document</label>
+                        <select id="userDocument" required>
+                            <option value="">Choose a Document...</option>
+                            <option value="Aadhaar Card">Aadhaar Card</option>
+                            <option value="PAN Card">PAN Card</option>
+                            <option value="Bank Account">Bank Account / Passbook</option>
+                            <option value="BPL Ration Card">BPL / Ration Card</option>
+                            <option value="Income Certificate">Income Certificate</option>
+                            <option value="Caste Certificate">Caste Certificate</option>
+                            <option value="Student ID">Student ID / School Certificate</option>
+                            <option value="Land Documents">Land / Property Documents</option>
+                            <option value="Voter ID">Voter ID</option>
+                            <option value="Driving License">Driving License</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary"
+                        style="background-color: var(--secondary-color); width: 100%;">Search by Document</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Results Section -->
+    <section class="section" id="resultsSection" style="padding-top: 0; display: none;">
+        <div class="container">
+            <h3 id="resultsTitle" style="color: var(--primary-color); margin-bottom: 20px;">Recommended Schemes</h3>
+            <div id="eligibilityResultsGrid">
+                <!-- Results injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 GovSchemes India. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+    <style>
+        .eligibility-container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: var(--card-shadow);
+            max-width: 800px;
+            margin: 0 auto 40px;
+            border-top: 5px solid var(--accent-color);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+
+        .form-group select:focus,
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+        }
+
+        @media (max-width: 600px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+
+</html>

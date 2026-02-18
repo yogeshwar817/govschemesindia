@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GovSchemes India - Major Central Government Schemes</title>
+    <meta name="description"
+        content="Explore major active Central Government schemes of India. Find financial, housing, agriculture, and education schemes easily.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- premium background elements -->
+    <div class="tech-bg">
+        <div class="code-pattern"></div>
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-landmark"></i>
+                <span>GovSchemes<span class="highlight">India</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="schemes.html">All Schemes</a></li>
+                <li><a href="eligibility.html">Check Eligibility</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <span class="badge">Official Government Schemes Portal Guide</span>
+            <h1>Empowering Citizens with <br> <span class="text-gold">Government Initiatives</span></h1>
+            <p>Access details of major Central Government schemes for financial security, housing, agriculture, and
+                more.</p>
+
+            <div class="search-box">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="schemeSearch"
+                    placeholder="Search schemes for DIRECT APPLY (e.g., 'Pension', 'Farmers')...">
+                <button class="btn-primary">Search</button>
+                <div id="heroSearchResults" class="quick-results-panel"></div>
+            </div>
+
+            <!-- Quick Stats/Tags causing credibility -->
+            <div class="hero-tags">
+                <span><i class="fa-solid fa-check-circle"></i> Verified Info</span>
+                <span><i class="fa-solid fa-refresh"></i> Updated 2026</span>
+                <span><i class="fa-solid fa-users"></i> Citizen Centric</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section class="section categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Browse by Category</h2>
+                <div class="line"></div>
+            </div>
+            <div class="category-grid" id="categoryGrid">
+                <!-- Injected via JS -->
+                <div class="category-card" data-category="Financial">
+                    <i class="fa-solid fa-coins"></i>
+                    <h3>Financial Service</h3>
+                    <p>Banking, Insurance, Pension</p>
+                </div>
+                <div class="category-card" data-category="Housing">
+                    <i class="fa-solid fa-home"></i>
+                    <h3>Housing</h3>
+                    <p>Urban & Rural Housing</p>
+                </div>
+                <div class="category-card" data-category="Agriculture">
+                    <i class="fa-solid fa-wheat"></i>
+                    <h3>Agriculture</h3>
+                    <p>Crop Insurance, Income Support</p>
+                </div>
+                <div class="category-card" data-category="Education">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                    <p>Skill Development, Scholarships</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Schemes Section -->
+    <section class="section featured-schemes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Schemes</h2>
+                <a href="schemes.html" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="schemes-grid" id="featuredSchemesGrid">
+                <!-- Loading State -->
+                <div class="loading-spinner"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>GovSchemes<span class="highlight">India</span></h3>
+                    <p>Making government schemes accessible to every citizen. Information sourced from official
+                        ministries.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="schemes.html">Schemes</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-legal">
+                    <p>Disclaimer: This is an informational website and not an official government portal.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GovSchemes India. All rights reserved.</p>
+                <div class="tech-badge">
+                    <i class="fa-brands fa-html5"></i> <i class="fa-brands fa-css3-alt"></i> <i
+                        class="fa-brands fa-js"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
